@@ -33,13 +33,14 @@ export const experience: ExperienceEntry[] = [
     companyUrl: 'https://versor.in',
     period: 'Apr 2026 — Present',
     summary:
-      'versor.in — a web studio that builds websites and QR menus for restaurants and cafés. Started as freelance client work in April 2026; I design, build and run every site myself.',
+      'versor.in — a web studio that builds websites and QR menus for restaurants and cafés. It started as freelance work in April 2026, became a subscription startup in July, and turned into a studio in August when every client paid for one-time builds instead. I design, build and run every site myself.',
     bullets: [
-      'Built the whole platform on Next.js and Firebase (Firestore, Auth, Storage), deployed on Vercel: a restaurant edits its menu from Google Sheets or an admin dashboard and it publishes across its QR menu, website and SEO pages.',
-      '7 paying clients, won through 70+ in-person meetings with owners and managers; 13 live builds in all.',
+      'Built the whole platform on Next.js and Firebase (Firestore, Auth, Storage), deployed on Vercel: a restaurant edits its menu from Google Sheets or an admin dashboard and it publishes across its QR menu, website and printable menu.',
+      '7 paying clients, won through 70+ in-person meetings with owners and managers, mostly held after internship hours; 13 live builds in all.',
       'Built menu-core after 10 per-client copies of the menu parser drifted apart: one typed TypeScript core with 54 tests, where a per-venue config holds every difference. Venues move to it at their next update.',
-      'Designed a researched, India-first three-tier pricing architecture with a module-routing rule so every future product has a place without redesigning the pricing page — and converted the unbuilt operations tier from a sold SKU into a waitlist, because a feature reaches the pricing page only once a venue is live on it.',
+      'In the startup phase, designed India-first subscription pricing from ₹999 a month. Nobody subscribed, while clients paid ₹16k–₹70k per build, so I deleted the monthly plans and moved to fixed, scoped one-time offers priced from my own invoices.',
     ],
     stack: ['Next.js', 'TypeScript', 'Firebase', 'Vercel', 'Google Sheets API'],
+    deck: { label: 'Read the story, from startup to studio', url: 'https://versor.in/whats-this-all-about' },
   },
 ]
