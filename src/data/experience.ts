@@ -36,7 +36,7 @@ export const experience: ExperienceEntry[] = [
       'versor.in — a web studio that builds websites and QR menus for restaurants and cafés. Started as freelance client work in April 2026; I design, build and run every site myself.',
     bullets: [
       'Built the whole platform on Next.js and Firebase (Firestore, Auth, Storage), deployed on Vercel: a restaurant edits its menu from Google Sheets or an admin dashboard and it publishes across its QR menu, website and SEO pages.',
-      '6 paying clients, won through 70+ in-person meetings with owners and managers; 13 production builds in all, counting demos and rebuilds.',
+      '7 paying clients, won through 70+ in-person meetings with owners and managers; 13 live builds in all.',
       'Extracted the shared sync engine after thirteen forked copies of the per-client parser drifted apart — a typed, tested TypeScript core where one venue config absorbs all per-restaurant difference.',
       'Designed a researched, India-first three-tier pricing architecture with a module-routing rule so every future product has a place without redesigning the pricing page — and converted the unbuilt operations tier from a sold SKU into a waitlist, because a feature reaches the pricing page only once a venue is live on it.',
     ],

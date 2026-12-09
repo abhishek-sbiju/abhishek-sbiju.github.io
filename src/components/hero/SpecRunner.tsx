@@ -14,7 +14,7 @@ function buildLines(rating: number, rank: string): SpecLine[] {
     { text: "test('abhishek smitha biju', () => {", indent: 0 },
     { text: "expect(role).toBe('engineer & founder')", indent: 1, assert: true },
     { text: "expect(fourkites).toMigrate('virtuoso → playwright')", indent: 1, assert: true },
-    { text: 'expect(versor.payingClients).toBe(6)', indent: 1, assert: true },
+    { text: 'expect(versor.payingClients).toBe(7)', indent: 1, assert: true },
     {
       text: `expect(codeforces.rating).toBe(${rating})`,
       indent: 1,
@@ -108,7 +108,7 @@ export default function SpecRunner() {
       </div>
 
       <p className="sr-only">
-        All checks pass: engineer and founder, Playwright test migration at FourKites, six paying
+        All checks pass: engineer and founder, Playwright test migration at FourKites, seven paying
         Versor clients, Codeforces rating {cf.rating}.
       </p>
     </div>

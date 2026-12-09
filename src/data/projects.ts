@@ -40,7 +40,7 @@ export const projects: Project[] = [
     tagline: 'Websites and QR menus for restaurants',
     description:
       'A restaurant edits its menu once — from Google Sheets or an admin dashboard — and it publishes across its QR menu, website and SEO pages, so nothing goes stale in one place and not another. Secure per-restaurant admin, image pipeline, and a templated onboarding setup that turned near-identical client builds into a product.',
-    highlight: '6 paying clients · 13 production builds · 70+ owner meetings',
+    highlight: '7 paying clients · 13 live builds · 70+ owner meetings',
     tags: ['Next.js', 'TypeScript', 'Firebase', 'Vercel'],
     live: 'https://versor.in',
   },
