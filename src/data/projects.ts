@@ -21,7 +21,7 @@ export const projects: Project[] = [
       'A teaching site built on one rule: nothing reaches a reader that the build has not checked. Lessons are generated from data by a Python pipeline, then audited for design-token drift and drill-answer bias — and the audit reads the built HTML, so a page that forgot to rebuild fails too. 1,128 chess exercises are decoded from the book’s own diagram glyphs rather than typed in: the font encodes each square’s colour in letter case, so a mis-sliced grid contradicts itself on the first row.',
     highlight: '1,128 exercises decoded · the verifier is itself tested by corrupting a number',
     tags: ['Python', 'JavaScript', 'Playwright', 'chess.js'],
-    github: 'https://github.com/abhishek-sbiju/invariant-build',
+    github: 'https://github.com/abhishek-sbiju/invariant',
     live: 'https://invariant.org.in/learn/dsa',
     badge: 'Open source',
   },

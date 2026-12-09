@@ -4,16 +4,16 @@ export const projectDirectory = [
     "category": "Products",
     "description": "Restaurant websites and digital menus with owner-managed content.",
     "live": "https://versor-one.vercel.app",
-    "private": "Application source, configuration and deployment setup.",
-    "overview": "https://github.com/abhishek-sbiju/project-showcase/tree/main/projects/Versor"
+    "private": "Client sites stay private by agreement. The shared menu parser is public: versor-menu-core.",
+    "overview": "https://github.com/abhishek-sbiju/versor-menu-core"
   },
   {
     "name": "BigO",
     "category": "Products",
     "description": "Invariant combines interactive algorithm study decks with an owner-only personal workspace.",
     "live": "https://www.invariant.org.in/",
-    "private": "Full application source, owner-only personal workspace and operational configuration.",
-    "overview": "https://github.com/abhishek-sbiju/project-showcase/tree/main/projects/BigO"
+    "private": "The owner-only Life OS data, book-derived chess data and course papers. The engine, one full deck, the sync rules, security rules and tests are public.",
+    "overview": "https://github.com/abhishek-sbiju/invariant"
   },
   {
     "name": "invariant-backup",

@@ -37,7 +37,7 @@ export const experience: ExperienceEntry[] = [
     bullets: [
       'Built the whole platform on Next.js and Firebase (Firestore, Auth, Storage), deployed on Vercel: a restaurant edits its menu from Google Sheets or an admin dashboard and it publishes across its QR menu, website and SEO pages.',
       '7 paying clients, won through 70+ in-person meetings with owners and managers; 13 live builds in all.',
-      'Extracted the shared sync engine after thirteen forked copies of the per-client parser drifted apart — a typed, tested TypeScript core where one venue config absorbs all per-restaurant difference.',
+      'Built menu-core after 10 per-client copies of the menu parser drifted apart: one typed TypeScript core with 54 tests, where a per-venue config holds every difference. Venues move to it at their next update.',
       'Designed a researched, India-first three-tier pricing architecture with a module-routing rule so every future product has a place without redesigning the pricing page — and converted the unbuilt operations tier from a sold SKU into a waitlist, because a feature reaches the pricing page only once a venue is live on it.',
     ],
     stack: ['Next.js', 'TypeScript', 'Firebase', 'Vercel', 'Google Sheets API'],
