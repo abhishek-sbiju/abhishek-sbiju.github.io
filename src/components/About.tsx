@@ -2,7 +2,7 @@ import Section from './Section'
 import Reveal from './Reveal'
 
 const currently = [
-  'Growing Versor into a subscription SaaS',
+  'Building and running sites for Versor’s restaurant clients',
   'Building Invariant — a teaching site that refuses to ship an unchecked claim',
   'Practising C++ on Codeforces — DS & DP',
 ]
@@ -24,9 +24,8 @@ export default function About() {
               >
                 Versor
               </a>
-              , a smart-menu platform for restaurants. I wrote every layer of it, sat through 70+
-              customer-discovery meetings, and kept knocking on doors until it was running in
-              thirteen venues.
+              , a small web studio for restaurants and cafés. I write every layer myself, and I won
+              its 6 paying clients through 70+ in-person meetings with owners.
             </p>
             <p>
               This summer I was a software engineer intern at FourKites, where I wrote the design

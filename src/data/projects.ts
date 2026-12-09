@@ -26,11 +26,21 @@ export const projects: Project[] = [
     badge: 'Open source',
   },
   {
+    name: 'Invariant — Life',
+    tagline: 'Offline-first personal operations system',
+    description:
+      'The other half of Invariant. Work, intake, training, timetable, money and a journal in one dashboard: an Android app writes to Firestore and the laptop reflects it the same second, and both halves work offline and reconcile afterwards. The interesting part is not the features — it is the guarantees around them. Soft deletes are mandatory, because a hard delete cannot propagate to a device that was offline when it happened, and nothing two devices can touch is ever an array. The app is owner-only; the link is the public overview. Architecture, schema and correctness rules are mine; application code is largely AI-assisted.',
+    highlight:
+      'One of 63 suites asserts the deployed security rules match the repo — writing it found a real hole',
+    tags: ['Firestore', 'JavaScript', 'Capacitor', 'Playwright', 'Python'],
+    live: 'https://invariant.org.in',
+  },
+  {
     name: 'Versor',
-    tagline: 'Smart menu platform for restaurants',
+    tagline: 'Websites and QR menus for restaurants',
     description:
       'A restaurant edits its menu once — from Google Sheets or an admin dashboard — and it publishes across its QR menu, website and SEO pages, so nothing goes stale in one place and not another. Secure per-restaurant admin, image pipeline, and a templated onboarding setup that turned near-identical client builds into a product.',
-    highlight: 'Deployed for 13 restaurants and cafés · 70+ discovery meetings',
+    highlight: '6 paying clients · 13 production builds · 70+ owner meetings',
     tags: ['Next.js', 'TypeScript', 'Firebase', 'Vercel'],
     live: 'https://versor.in',
   },
@@ -57,9 +67,9 @@ export const projects: Project[] = [
     tagline: 'Two Unity games, built and published',
     description:
       'A 2D space shooter and a 2D platformer, both built through Unity course projects and taken all the way to a published release — art, audio, packaging and shipping included. SpaceSaber plays in the browser; The Last Human is a downloadable build. On SpaceSaber I reworked the level layouts and the menu rather than shipping the course’s; the underlying gameplay systems are the course’s own. How I learned that finishing and shipping is a separate skill from writing the code.',
-    highlight: 'Both published on itch.io · source public',
+    highlight: 'Both published on itch.io · The Last Human source public',
     tags: ['Unity', 'C#'],
-    github: 'https://github.com/abhishek-sbiju/SpaceSaber',
+    github: 'https://github.com/abhishek-sbiju/TheLastHuman-2DGame-',
     links: [
       { label: 'Play', url: 'https://abhisheksbiju.itch.io/spacesaber' },
       { label: 'Download', url: 'https://abhisheksbiju.itch.io/thelasthuman' },

@@ -7,7 +7,7 @@ export const profile = {
   availability: 'Open to SWE internship roles',
   headline: 'I ship software end to end — then prove it works.',
   subheadline:
-    'Third-year CS at BITS Pilani, Goa. Founder of Versor, a restaurant menu platform deployed in 13 venues. Built the test-migration tooling at FourKites, where the part I am proudest of is the oracle that blocks tests which pass when they should not. Codeforces Specialist.',
+    'Third-year CS at BITS Pilani, Goa. I run Versor, a small web studio that builds websites and QR menus for 6 paying restaurant and café clients. At FourKites I built the converter behind the VirtuosoQA to Playwright test migration, and the check that blocks tests which pass when they should not. Codeforces Specialist (max 1512).',
   resumeFile: 'Abhishek_Smitha_Biju_Resume.pdf',
   links: {
     github: 'https://github.com/abhishek-sbiju',

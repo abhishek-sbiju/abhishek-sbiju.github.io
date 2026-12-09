@@ -28,18 +28,17 @@ export const experience: ExperienceEntry[] = [
     deck: { label: 'Open the interactive work deck', url: '/fourkites-deck.html' },
   },
   {
-    role: 'Founder',
+    role: 'Founder & Engineer',
     company: 'Versor',
     companyUrl: 'https://versor.in',
-    period: 'Jun 2026 — Present',
+    period: 'Apr 2026 — Present',
     summary:
-      'versor.in — a smart menu platform for restaurants, built and run end to end as a solo founder.',
+      'versor.in — a web studio that builds websites and QR menus for restaurants and cafés. Started as freelance client work in April 2026; I design, build and run every site myself.',
     bullets: [
       'Built the whole platform on Next.js and Firebase (Firestore, Auth, Storage), deployed on Vercel: a restaurant edits its menu from Google Sheets or an admin dashboard and it publishes across its QR menu, website and SEO pages.',
-      'Built and deployed menu surfaces for 13 restaurants and cafés, and ran 70+ customer-discovery meetings with owners and managers to decide what to actually build.',
+      '6 paying clients, won through 70+ in-person meetings with owners and managers; 13 production builds in all, counting demos and rebuilds.',
       'Extracted the shared sync engine after thirteen forked copies of the per-client parser drifted apart — a typed, tested TypeScript core where one venue config absorbs all per-restaurant difference.',
       'Designed a researched, India-first three-tier pricing architecture with a module-routing rule so every future product has a place without redesigning the pricing page — and converted the unbuilt operations tier from a sold SKU into a waitlist, because a feature reaches the pricing page only once a venue is live on it.',
-      'Now converting one-time implementation revenue into subscriptions for the Indian restaurant industry.',
     ],
     stack: ['Next.js', 'TypeScript', 'Firebase', 'Vercel', 'Google Sheets API'],
   },

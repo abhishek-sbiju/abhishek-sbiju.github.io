@@ -10,22 +10,6 @@ export interface PrivateProject {
 
 export const privateProjects: PrivateProject[] = [
   {
-    name: 'Invariant — Life',
-    tagline: 'Offline-first personal operations system',
-    description:
-      'Work, intake, training, timetable, money and a journal in one dashboard. An Android app writes to Firestore and the laptop reflects it the same second; both halves work offline and reconcile afterwards. The interesting part is not the features — it is the guarantees around them: an event-sourced schema where soft deletes are mandatory, because a hard delete cannot propagate to a device that was offline when it happened.',
-    role: 'Architecture, schema and correctness rules mine; application code largely AI-assisted',
-    features: [
-      'Two halves, two opposite sync rules — study progress merges so it cannot be lost, the life log is last-write-wins per field so a correction is never discarded',
-      'Made safe by one schema rule: nothing two devices can touch is ever an array',
-      'One of 63 test suites asserts the deployed security rules match the repository — permission-denied is the pass',
-      'Writing that suite found a real hole: Firestore evaluates rules with OR, so a blanket grant followed by a deny never revoked anything',
-      'Weekly assessments are append-only in the rules, not only in the writer — a re-analysis writes the next revision beside the old one',
-    ],
-    tags: ['Firestore', 'JavaScript', 'Capacitor', 'Playwright', 'Python'],
-    note: 'Owner-only app — walkthrough available on request',
-  },
-  {
     name: 'Versor Platform Core',
     tagline: 'The engine behind versor.in',
     description:

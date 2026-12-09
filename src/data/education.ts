@@ -2,12 +2,12 @@ export const education = {
   degree: 'B.E. Computer Science',
   school: 'BITS Pilani, Goa Campus',
   period: '2024 — 2028 (expected)',
-  detail: 'CGPA 7.41',
+  detail: 'CGPA 7.42',
 }
 
 export const achievements: string[] = [
-  'Codeforces Specialist — 265+ problems solved in C++, strongest on data structures and dynamic programming (live rating up top).',
-  'Shipped 5+ real client products, idea to live deployment, by the end of second year.',
+  'Codeforces Specialist, max rating 1512: 267 problems in C++, strongest on data structures and dynamic programming (live rating up top).',
+  'LeetCode contest rating 1598, top 25%.',
   'Participated in the Integral Cup mathematics competition.',
 ]
 
