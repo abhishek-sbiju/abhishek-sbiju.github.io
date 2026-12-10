@@ -24,7 +24,7 @@ export default function About() {
               >
                 Versor
               </a>
-              , a small web studio for restaurants and cafés. I write every layer myself, and I won
+              , a small web agency for restaurants and cafés. I write every layer myself, and I won
               its 7 paying clients through 70+ in-person meetings with owners.
             </p>
             <p>
