@@ -1,7 +1,7 @@
 export const education = {
   degree: 'B.E. Computer Science',
   school: 'BITS Pilani, Goa Campus',
-  period: '2024 — 2028 (expected)',
+  period: '2024 – 2028 (expected)',
   detail: 'CGPA 7.42',
 }
 

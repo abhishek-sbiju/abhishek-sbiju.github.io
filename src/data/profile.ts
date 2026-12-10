@@ -5,9 +5,9 @@ export const profile = {
   location: 'Chennai & Goa, India',
   email: 'abhishekbijuw2005@gmail.com',
   availability: 'Open to SWE internship roles',
-  headline: 'I ship software end to end — then prove it works.',
+  headline: 'I build software end to end, then check that it works.',
   subheadline:
-    'Third-year CS at BITS Pilani, Goa. I run Versor, a small web agency that builds websites and QR menus for 7 paying restaurant and café clients. At FourKites I built the converter behind the VirtuosoQA to Playwright test migration, and the check that blocks tests which pass when they should not. Codeforces Specialist (max 1512).',
+    'Third-year CS at BITS Pilani, Goa. I run Versor, a small web agency that builds websites and QR menus for 7 paying restaurant and café clients. At FourKites I built the converter behind the VirtuosoQA to Playwright test migration, and the check that fails any migrated test that passes when it shouldn’t. Codeforces Specialist (max 1512).',
   resumeFile: 'Abhishek_Smitha_Biju_Resume.pdf',
   links: {
     github: 'https://github.com/abhishek-sbiju',

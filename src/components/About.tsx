@@ -3,19 +3,19 @@ import Reveal from './Reveal'
 
 const currently = [
   'Building and running sites for Versor’s restaurant clients',
-  'Building Invariant — a teaching site that refuses to ship an unchecked claim',
-  'Practising C++ on Codeforces — DS & DP',
+  'Building Invariant, a teaching site that checks every page before it goes live',
+  'Practising C++ on Codeforces, mostly data structures and DP',
 ]
 
 export default function About() {
   return (
-    <Section id="about" eyebrow="About" title="Builder first, student second." meta="Chennai & Goa · IST">
+    <Section id="about" eyebrow="About" title="I build things people use." meta="Chennai & Goa · IST">
       <div className="grid gap-px bg-line lg:grid-cols-[7fr_5fr]">
         <Reveal className="bg-bg">
           <div className="flex h-full flex-col justify-center space-y-5 px-5 py-12 text-base leading-relaxed text-muted sm:px-10 sm:text-lg">
             <p>
-              I'm Abhishek — a third-year computer science student at BITS Pilani, Goa, who would
-              rather ship something real than polish a toy project. In my first two years I founded{' '}
+              I'm Abhishek, a third-year computer science student at BITS Pilani, Goa. In my first
+              two years I founded{' '}
               <a
                 href="https://versor.in"
                 target="_blank"
@@ -28,15 +28,14 @@ export default function About() {
               its 7 paying clients through 70+ in-person meetings with owners.
             </p>
             <p>
-              This summer I was a software engineer intern at FourKites, where I wrote the design
-              for the VirtuosoQA → Playwright test migration and built the converter behind it. The
-              part I'm proudest of isn't the tests I migrated — it's the oracle I built beside them,
-              which reconciles every migrated test against its original recording and blocks any
-              test that passes when it shouldn't. A green test that asserts nothing is worse than no
-              test at all.
+              This summer I was a software engineer intern at FourKites. I wrote the design for
+              moving the team's VirtuosoQA tests to Playwright and built the converter behind it. I'm
+              proudest of the check I built next to the migrated tests: it compares each one with its
+              original recording and blocks any test that passes when it shouldn't, because a green
+              test that asserts nothing is worse than no test.
             </p>
             <p>
-              That's the standard I hold my own projects to. It's the whole idea behind{' '}
+              I hold my own projects to the same standard. In{' '}
               <a
                 href="https://invariant.org.in/learn/dsa"
                 target="_blank"
@@ -45,8 +44,7 @@ export default function About() {
               >
                 Invariant
               </a>
-              , where nothing reaches a reader that the build hasn't checked: if it isn't verified,
-              it isn't done.
+              , nothing reaches a reader until the build has checked it.
             </p>
           </div>
         </Reveal>
